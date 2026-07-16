@@ -1,0 +1,1 @@
+browser-specific storage, no cloud sync, single-file scalability
