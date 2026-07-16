@@ -1,0 +1,1 @@
+single-file structure, major data objects, and application flow
