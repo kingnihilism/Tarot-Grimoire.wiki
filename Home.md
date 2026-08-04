@@ -1,5 +1,11 @@
-Welcome to the Tarot-Grimoire wiki!
 # Marcy’s Deck Grimoire Wiki
+
+This wiki documents the architecture, data models, interface design, and development decisions behind Marcy’s Deck Grimoire, a browser-based tarot and oracle tracking application built with HTML, CSS, and vanilla JavaScript.
+
+The application supports five card systems, dynamic spread logging, local data persistence, JSON backup and restoration, search and filtering, statistics, and responsive browser use.
+
+- [Open the live application](https://kingnihilism.github.io/Tarot-Grimoire/)
+- [View the source repository](https://github.com/kingnihilism/Tarot-Grimoire)
 
 ## Documentation
 
