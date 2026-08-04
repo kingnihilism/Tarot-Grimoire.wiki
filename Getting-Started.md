@@ -1,6 +1,6 @@
 # Getting Started
 
-[[← Back to Home]
+[← Back to Home](https://github.com/kingnihilism/Tarot-Grimoire/wiki)
 
 Marcy’s Deck Grimoire is a browser-based tarot and oracle reference and spread-tracking application built with HTML, CSS, and vanilla JavaScript.
 
@@ -10,7 +10,7 @@ The application runs entirely in the browser and does not require an account, se
 
 Use the hosted version of the project:
 
-[[Open Marcy’s Deck Grimoire](https://kingnihilism.github.io/Tarot-Grimoire/)](https://kingnihilism.github.io/Tarot-Grimoire/)
+[Open Marcy’s Deck Grimoire](https://kingnihilism.github.io/Tarot-Grimoire/)](https://kingnihilism.github.io/Tarot-Grimoire/)
 
 The application opens directly in a modern web browser.
 
@@ -157,4 +157,4 @@ No external fonts, content delivery networks, frameworks, or network requests ar
 
 ---
 
-[[← Back to Home]
+[← Back to Home](https://github.com/kingnihilism/Tarot-Grimoire/wiki)
