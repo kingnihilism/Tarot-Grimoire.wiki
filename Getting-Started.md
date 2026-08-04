@@ -149,11 +149,12 @@ No external fonts, content delivery networks, frameworks, or network requests ar
 
 ## Next Pages
 
-* [[Five-Deck System](https://chatgpt.com/c/Five-Deck-System)](Five-Deck-System)
-* [[Card Data Models](https://chatgpt.com/c/Card-Data-Models)](Card-Data-Models)
-* [[Spread Logger](https://chatgpt.com/c/Spread-Logger)](Spread-Logger)
-* [[Data Management](https://chatgpt.com/c/Data-Management)](Data-Management)
-* [[Troubleshooting](https://chatgpt.com/c/Troubleshooting)](Troubleshooting)
+* [[Five-Deck System](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Five-Deck-System)](Five-Deck-System)
+* [[Card Data Models](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Card-Data-Models)](Card-Data-Models)
+* [[Spread Logger](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Logger)](Spread-Logger)
+* [[Spread Templates](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Templates)](Spread-Templates)
+* [[Data Management](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Templates)](](Data-Management)
+* [[Troubleshooting](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Troubleshooting)](Troubleshooting)
 
 ---
 
