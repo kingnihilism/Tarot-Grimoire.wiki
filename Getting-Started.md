@@ -10,7 +10,7 @@ The application runs entirely in the browser and does not require an account, se
 
 Use the hosted version of the project:
 
-[Open Marcy’s Deck Grimoire](https://kingnihilism.github.io/Tarot-Grimoire/)](https://kingnihilism.github.io/Tarot-Grimoire/)
+[Open Marcy’s Deck Grimoire](https://kingnihilism.github.io/Tarot-Grimoire/)
 
 The application opens directly in a modern web browser.
 
@@ -149,12 +149,12 @@ No external fonts, content delivery networks, frameworks, or network requests ar
 
 ## Next Pages
 
-* [[Five-Deck System](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Five-Deck-System)](Five-Deck-System)
-* [[Card Data Models](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Card-Data-Models)](Card-Data-Models)
-* [[Spread Logger](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Logger)](Spread-Logger)
-* [[Spread Templates](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Templates)](Spread-Templates)
-* [[Data Management](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Templates)](](Data-Management)
-* [[Troubleshooting](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Troubleshooting)](Troubleshooting)
+* [[Five-Deck System](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Five-Deck-System)]
+* [[Card Data Models](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Card-Data-Models)]
+* [[Spread Logger](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Logger)]
+* [[Spread Templates](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Templates)]
+* [[Data Management](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Templates)]
+* [[Troubleshooting](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Troubleshooting)]
 
 ---
 
