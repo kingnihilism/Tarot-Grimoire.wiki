@@ -149,7 +149,7 @@ No external fonts, content delivery networks, frameworks, or network requests ar
 
 ## Next Pages
 
-* [[Five-Deck System](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Five-Deck-System)]
+* [[Six-Deck System](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Six-Deck-System)]
 * [[Card Data Models](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Card-Data-Models)]
 * [[Spread Logger](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Logger)]
 * [[Spread Templates](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Templates)]
