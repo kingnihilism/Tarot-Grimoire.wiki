@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - [Architecture](Architecture)
-- [Five-Deck System](Five-Deck-System)
+- [Six-Deck System](Six-Deck-System)
 - [Card Data Models](Card-Data-Models)
 - [Spread Logger](Spread-Logger)
 - [Spread Templates](Spread-Templates)
