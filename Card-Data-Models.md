@@ -799,7 +799,7 @@ data/
 ## Related Pages
 
 * [Architecture](Architecture)
-* [Five-Deck System](Five-Deck-System)
+* [Six-Deck System](Six-Deck-System)
 * [Search and Filtering](Search-and-Filtering)
 * [Spread Logger](Spread-Logger)
 * [Statistics](Statistics)
