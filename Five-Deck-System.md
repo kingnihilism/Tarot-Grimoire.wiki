@@ -1,479 +1,260 @@
-# Five-Deck System
+# Six-Deck System
 
 [← Back to Home](https://github.com/kingnihilism/Tarot-Grimoire/wiki)
 
-Marcy’s Deck Grimoire supports five tarot and oracle decks within one application.
+Marcy's Deck Grimoire supports six decks across three divination systems: Tarot, Oracle, and Lenormand.
 
-Each deck has a different structure, purpose, and data model. The application does not treat all cards as interchangeable. Instead, it preserves the distinctions between tarot, oracle, temple-based, archetypal, and paired angel-and-demon systems.
+Each deck has its own structure, purpose, interpretation method, and role within the reading system.
 
 ## System Overview
 
-| Deck                      | Type          | Cards | Role                                      |
-| ------------------------- | ------------- | ----: | ----------------------------------------- |
-| 🌙 Sailor Moon Tarot      | Tarot         |    78 | Main narrative of the reading             |
-| 💋 Erotic Tarot           | Tarot         |    78 | Erotic archetypes and energetic dynamics  |
-| 🌺 African Goddess Rising | Oracle        |    44 | Spiritual authority and final perspective |
-| 🌶 Kimbition Oracle       | Oracle        |    45 | Fantasy, desire, and power dynamics       |
-| 😇👿 Heaven & Hell Oracle | Paired Oracle |    72 | Alignment versus distortion               |
+| Deck | Type | Cards | Role |
+|---|---|---:|---|
+| 🌙 Sailor Moon Tarot | Tarot | 78 | Main narrative of the reading |
+| 💋 Erotic Tarot | Tarot | 78 | Erotic archetypes and underlying energetic dynamics |
+| 🌺 African Goddess Rising | Oracle | 44 | Spiritual authority and integration |
+| 🌶️ Kimbition Oracle | Oracle | 45 | Manifestations of fantasy, desire, and power |
+| 😇😈 Heaven & Hell Oracle | Paired Oracle | 72 | Alignment and distortion |
+| 🦉 Romantic Lenormand | Lenormand | 37 | Practical circumstances, interactions, and developments |
+| **Total** | **Three systems** | **354** | |
 
-The five-deck system allows one reading to contain multiple layers without forcing every deck into the same interpretation style.
+## Individual Deck Roles
 
-## Why Multiple Decks Are Supported
+### 🌙 Sailor Moon Tarot
 
-Different decks answer different parts of a question.
+Provides the main narrative and establishes the central situation of a reading.
 
-A tarot deck may describe the overall situation, while an oracle deck may add:
+- General life circumstances
+- Emotional movement
+- Personal development
+- Conflict and motivation
+- Major life themes
 
-* Emotional context
-* Spiritual themes
-* Shadow expressions
-* Desire or fantasy
-* Power dynamics
-* Alignment or distortion
-* A final reflective message
+**Structure:** 78 cards, including 22 Major Arcana and 56 Minor Arcana.
 
-The application allows cards from all five decks to appear in the same spread.
+### 💋 Erotic Tarot
 
-Each card entry still records its original deck, orientation, position, and notes.
+Explores attraction, intimacy, vulnerability, desire, and underlying energetic dynamics.
 
-## Sailor Moon Tarot
+- Erotic archetypes
+- Sexual chemistry
+- Relationship dynamics
+- Attachment and vulnerability
+- Power exchange
 
-### System Role
+**Structure:** 78 cards with deck-specific suit translations and interpretations.
 
-Sailor Moon Tarot provides the main narrative of a reading.
+### 🌺 African Goddess Rising Oracle
 
-It is used to identify:
+Provides spiritual authority, ancestral perspectives, and integration.
 
-* The central situation
-* Emotional movement
-* Conflict
-* Motivation
-* Development over time
-* The likely direction of events
+- Spiritual guidance
+- Ancestral themes
+- Embodiment
+- Healing
+- Shadow work
+- Personal power
 
-### Structure
+**Structure:** 44 cards organized across nine Temples.
 
-Sailor Moon Tarot follows the standard 78-card tarot structure:
+### 🌶️ Kimbition Oracle
 
-* 22 Major Arcana
-* 56 Minor Arcana
-* Four suits
-* Four court ranks
+Explores the manifestations of fantasy, desire, and power dynamics.
 
-### Suit Translations
+- Hidden desires
+- Attraction
+- Fantasy
+- Dominance and submission
+- Personal expression
+- Relationship power dynamics
 
-| Sailor Moon | Standard Tarot |
-| ----------- | -------------- |
-| Crescent    | Cups           |
-| Talisman    | Swords         |
-| Rods        | Wands          |
-| Crystals    | Pentacles      |
+**Structure:** 45 archetype-based oracle cards with meanings, shadow expressions, lessons, and keywords.
 
-### Court Translations
+### 😇😈 Heaven & Hell Oracle
 
-| Sailor Moon | Standard Tarot |
-| ----------- | -------------- |
-| Maiden      | Page           |
-| Guardian    | Knight         |
-| Princess    | Queen          |
-| Queen       | King           |
+Examines alignment, distortion, and different expressions of an energy.
 
-The renamed suits and courts are preserved in the interface while remaining connected to traditional tarot meanings.
+- Balanced expressions
+- Blocked expressions
+- Self-sabotage
+- Internal conflict
+- Alignment and misalignment
 
-### Application Support
+**Structure:** 72 paired angel-and-demon entries.
 
-The application includes:
+| Orientation | Expression |
+|---|---|
+| Upright | Angel or aligned expression |
+| Reversed | Demon or distorted expression |
 
-* Upright meanings
-* Reversed meanings
-* Suit translations
-* Court translations
-* Personal notes
-* Favorites
-* Deck-specific Major Arcana meanings
-* Card history tracking
+### 🦉 Romantic Lenormand
 
-## Erotic Tarot
+Introduced in **Version 14 — Romantic Lenormand Expansion**.
 
-### System Role
+Romantic Lenormand by Anna Oginski explores the practical circumstances surrounding a situation.
 
-Erotic Tarot focuses on attraction, intimacy, desire, vulnerability, and energetic dynamics.
+- Everyday life and circumstances
+- Romantic and interpersonal relationships
+- Career and financial matters
+- Communication and social dynamics
+- Decisions and alternative pathways
+- Travel and relocation
+- Obstacles and potential complications
+- Developments over time
 
-It can add context around:
+**Structure:** 37 physical cards covering 36 numbered positions.
 
-* Chemistry
-* Sexual expression
-* Emotional exposure
-* Attachment
-* Power exchange
-* Boundaries
-* Hidden desire
-* Relationship tension
+Birds and Owls are distinct alternatives for card 12, with individual meanings and separate card frequency tracking.
 
-### Structure
+#### Lenormand Polarity
 
-Erotic Tarot also follows the 78-card tarot system.
+| Classification | General Expression |
+|---|---|
+| 🟢 Positive | Favorable or supportive symbolism |
+| 🟡 Neutral | Context-dependent symbolism |
+| 🔴 Negative | Challenging symbolism |
 
-It includes:
+Lenormand follows an upright-only reading system. Each card has an explicit meaning and polarity classification.
 
-* Major Arcana
-* Minor Arcana
-* Four renamed suits
-* Upright and reversed meanings
+Surrounding cards, placement, and pull order influence the interpretation of a combination.
 
-### Suit Translations
+## Layering the Six Decks
 
-| Erotic Tarot | Standard Tarot |
-| ------------ | -------------- |
-| Shells       | Cups           |
-| Feathers     | Swords         |
-| Candles      | Wands          |
-| Roses        | Pentacles      |
+Each deck contributes a specific perspective within a multi-deck reading.
 
-### Major Arcana Translations
+```mermaid
+flowchart TD
+    A["🌙 Sailor Moon — Main narrative"]
+    B["💋 Erotic Tarot — Underlying mechanism"]
+    C["😇😈 Heaven & Hell — Alignment and distortion"]
+    D["🌶️ Kimbition — Manifestation of desire"]
+    E["🦉 Romantic Lenormand — Practical developments"]
+    F["🌺 African Goddess Rising — Spiritual integration"]
 
-| Erotic Tarot    | Standard Tarot |
-| --------------- | -------------- |
-| The Awakening   | Judgement      |
-| The High Priest | The Hierophant |
-
-### Application Support
-
-The application keeps Erotic Tarot data separate from Sailor Moon Tarot even when both decks contain cards with the same traditional name.
-
-This separation applies to:
-
-* Personal notes
-* Favorites
-* Statistics
-* Card history
-* Deck-specific Major Arcana meanings
-
-## African Goddess Rising Oracle
-
-### System Role
-
-African Goddess Rising provides a spiritual, ancestral, and reflective perspective.
-
-Within the five-deck system, it represents the final or highest-level perspective of a reading.
-
-It may highlight:
-
-* Spiritual authority
-* Ancestral themes
-* Embodiment
-* Healing
-* Shadow work
-* Personal power
-* Emotional or spiritual lessons
-
-### Structure
-
-The deck contains 44 cards organized across 9 Temples.
-
-Each card can include:
-
-```js
-{
-  meaning: "The central interpretation.",
-  shadow: "The wound, distortion, or blocked expression.",
-  embodiment: "A reflective question or action.",
-  keywords: ["keyword1", "keyword2"]
-}
+    A --> B --> C --> D --> E --> F
 ```
 
-### Temple-Based Organization
+The selection of decks depends on the question and the type of information being explored.
 
-Unlike tarot suits, the Temples group cards by broader spiritual or archetypal themes.
+## Dedicated Pull Trackers
 
-The application preserves this organization by:
+Version 14 introduces two tracker views with dedicated histories and statistics.
 
-* Displaying Temple headings
-* Grouping related cards
-* Providing Temple jump navigation
-* Including Temple content in search and display logic
+| Feature | Tarot and Oracle | Lenormand |
+|---|---|---|
+| Manual card entry | Yes | Yes |
+| Custom spreads | Yes | Yes |
+| Card notes | Yes | Yes |
+| Editable reading history | Yes | Yes |
+| Card History Search | Yes | Yes |
+| Orientation tracking | Yes | — |
+| Polarity statistics | — | Yes |
+| Ordered combination tracking | — | Yes |
+| JSON backup support | Yes | Yes |
 
-### Application Support
+Both trackers use consistent interface components and responsive layouts for desktop and mobile devices.
 
-African Goddess Rising cards include:
+## Lenormand Spread Templates
 
-* Goddess name
-* Temple
-* Meaning
-* Shadow expression
-* Embodiment question
-* Keywords
-* Personal notes
-* Favorites
+| Template | Card Count |
+|---|---:|
+| Single Card | 1 |
+| Three-Card Line | 3 |
+| Five-Card Line | 5 |
+| Nine-Card Box | 9 |
+| Grand Tableau | 36 |
+| Custom Spread | Flexible |
 
-## Kimbition Oracle
+Lenormand cards are recorded in their original pull order.
 
-### System Role
-
-Kimbition focuses on fantasy, desire, kink, identity, and power dynamics.
-
-It can add context around:
-
-* Hidden wants
-* Attraction
-* Control
-* Submission
-* Dominance
-* Play
-* Boundaries
-* Shame
-* Curiosity
-* Personal expression
-
-### Structure
-
-Kimbition uses an archetype-based oracle model rather than tarot suits or Temples.
-
-A typical card record includes:
-
-```js
-{
-  meaning: "The central reflective interpretation.",
-  shadow: "The blocked or distorted expression.",
-  lesson: "What the card asks the reader to examine.",
-  keywords: ["keyword1", "keyword2"]
-}
-```
-
-### Application Support
-
-Kimbition cards include:
-
-* Archetype name
-* Meaning
-* Shadow expression
-* Lesson
-* Keywords
-* Personal notes
-* Favorites
-
-Version 11 expanded Card Lookup so Kimbition keyword arrays are searchable.
-
-## Heaven & Hell Oracle
-
-### System Role
-
-Heaven & Hell represents two expressions of the same energy:
-
-* Alignment
-* Distortion
-
-The angel side reflects the supported, balanced, or highest expression.
-
-The demon side reflects the reversed, blocked, excessive, or distorted expression.
-
-### Structure
-
-The deck contains 72 paired entries.
-
-Each pair contains:
-
-* An angel
-* A demon
-* A shared theme
-* Upright interpretation
-* Reversed interpretation
-
-### Orientation Model
-
-| Orientation | Expression                    |
-| ----------- | ----------------------------- |
-| Upright     | Angel or aligned expression   |
-| Reversed    | Demon or distorted expression |
-
-This structure differs from a normal tarot reversal.
-
-The reversed side is not simply the opposite of the upright meaning. It represents a named paired entity and a separate expression of the same theme.
-
-### Application Support
-
-The interface displays:
-
-* Angel name
-* Demon name
-* Shared theme
-* Upright and reversed expressions
-* Personal notes
-* Favorites
-* Searchable names and themes
-
-## Layering the Decks
-
-A multi-deck reading can use the decks in sequence.
-
-Example:
+For example:
 
 ```text
-Sailor Moon Tarot
-    ↓
-Main situation and narrative
-
-Erotic Tarot
-    ↓
-Intimacy, attraction, or energetic dynamics
-
-Kimbition Oracle
-    ↓
-Desire, fantasy, and power expression
-
-Heaven & Hell Oracle
-    ↓
-Aligned versus distorted expression
-
-African Goddess Rising
-    ↓
-Final spiritual or reflective perspective
+Crossroads → Ship → Owls
 ```
 
-Not every reading must use all five decks.
+The line can be examined through neighboring pairs and their combined interpretation.
 
-The user can select only the decks relevant to the question.
+## Orientation Differences
 
-## Mixed-Deck Spread Support
+Each divination system follows its own interpretation model.
 
-The Spread Logger allows every card row to select its own deck.
+| Deck | Interpretation Model |
+|---|---|
+| Sailor Moon Tarot | Upright and reversed meanings |
+| Erotic Tarot | Upright and reversed energetic expressions |
+| African Goddess Rising | Main meaning, shadow, and embodiment |
+| Kimbition Oracle | Main meaning, shadow, and lesson |
+| Heaven & Hell Oracle | Angel and demon expressions |
+| Romantic Lenormand | Upright-only meanings, polarity, and combinations |
 
-A single saved spread may therefore contain:
+## Deck-Aware Data Management
 
-```text
-Card 1 — Sailor Moon Tarot
-Card 2 — Sailor Moon Tarot
-Card 3 — Erotic Tarot
-Card 4 — Kimbition Oracle
-Card 5 — African Goddess Rising
-Card 6 — Heaven & Hell Oracle
-```
-
-Each entry records:
-
-* Deck
-* Card
-* Position
-* Orientation
-* Notes
-* Section membership
-
-This makes mixed-deck readings searchable and trackable without losing the source of each card.
-
-## Deck-Aware Data Separation
-
-Some cards share names across multiple decks.
-
-For example, both tarot decks contain traditional Major Arcana names.
-
-To prevent notes and statistics from merging, the application uses a compound identifier:
+Personal notes and favorites use compound identifiers to distinguish cards across decks.
 
 ```text
 deck::cardname
 ```
 
-Example:
+Examples:
 
 ```text
 sailor::The Moon
 erotic::The Moon
+lenormand::Moon
+lenormand::Birds
+lenormand::Owls
 ```
 
-These are treated as separate records even though the visible card name is the same.
+Lenormand reading records can include:
 
-This pattern is used for:
+- Reading layout
+- Interpretation style
+- Reading category
+- Ordered card entries
+- Assigned positions
+- Individual card notes
+- Overall synthesis
+- Personal reflections
+- Tags
 
-* Personal notes
-* Favorites
-* Most Pulled Cards
-* Card history
-* Deck-specific meanings
+Personal combination interpretations are saved independently and included in JSON backups.
 
-## Deck-Specific Major Arcana Meanings
+## Technical Significance
 
-Sailor Moon Tarot and Erotic Tarot share the traditional Major Arcana structure, but the same card may read differently depending on the imagery and tone of the deck.
+The six-deck system demonstrates how a single application can accommodate multiple data models through shared interface components and deck-specific logic.
 
-Version 11 adds editable fields for:
+Shared functionality includes:
 
-* Deck-specific upright meaning
-* Deck-specific reversed meaning
+- Card lookup
+- Search and filtering
+- Personal notes
+- Favorites
+- Modal rendering
+- Spread logging
+- Reading history
+- Local data persistence
 
-These custom meanings are stored separately from the base RWS meanings.
+Deck-specific functionality includes:
 
-This allows the application to preserve both:
+- Tarot suit and court translations
+- Temple-based organization
+- Archetypal shadow and lesson fields
+- Angel-and-demon pairings
+- Lenormand polarity classifications
+- Ordered combination analysis
 
-```text
-Traditional tarot meaning
-+
-Deck-specific personal interpretation
-```
-
-## Search Across Different Deck Models
-
-Card Lookup uses deck-aware search logic.
-
-Depending on the selected deck, it may search:
-
-* Card name
-* Alternate name
-* Standard tarot name
-* Meaning
-* Reversed meaning
-* Shadow meaning
-* Lesson
-* Embodiment question
-* Angel name
-* Demon name
-* Theme
-* Keywords
-
-Because the decks use different schemas, the search system checks only the fields available for each card type.
-
-## Orientation Differences
-
-Orientation does not mean exactly the same thing across all five decks.
-
-| Deck                   | Upright                      | Reversed                                                   |
-| ---------------------- | ---------------------------- | ---------------------------------------------------------- |
-| Sailor Moon Tarot      | Standard upright expression  | Reversed or blocked expression                             |
-| Erotic Tarot           | Upright energetic expression | Reversed or distorted expression                           |
-| African Goddess Rising | Main meaning                 | Shadow may be stored separately rather than as orientation |
-| Kimbition              | Main meaning                 | Shadow or lesson may provide the contrasting expression    |
-| Heaven & Hell          | Angel expression             | Demon expression                                           |
-
-The interface preserves these differences instead of forcing all oracle cards into standard tarot reversal logic.
-
-## Why the System Is Useful Technically
-
-The five-deck system demonstrates how one application can support multiple data models through shared and deck-specific logic.
-
-Shared behavior includes:
-
-* Search
-* Notes
-* Favorites
-* Modal display
-* Spread logging
-* History tracking
-
-Deck-specific behavior includes:
-
-* Tarot translations
-* Temple grouping
-* Keywords
-* Shadow and lesson fields
-* Angel-and-demon pairs
-* Deck-specific Major Arcana meanings
-
-This balance allows the application to reuse interface components without erasing the differences between the decks.
+Version 14 continues the project's development through HTML, CSS, and vanilla JavaScript.
 
 ## Related Pages
 
-* [[Card Data Models](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Card-Data-Models)]
-* [[Spread Logger](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Spread-Logger)]
-* [[Statistics](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Statistics)]
-* [[Data Management](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Data-Management)]
-* [[Search and Filtering](https://github.com/kingnihilism/Tarot-Grimoire/wiki/Search-and-Filtering)]
+- [Card Data Models](Card-Data-Models)
+- [Spread Logger](Spread-Logger)
+- [Spread Templates](Spread-Templates)
+- [Statistics](Statistics)
+- [Data Management](Data-Management)
+- [Search and Filtering](Search-and-Filtering)
+- [Architecture](Architecture)
 
 ---
 
